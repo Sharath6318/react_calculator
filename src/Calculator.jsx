@@ -9,7 +9,7 @@ function Calculator() {
     function valIncrement(e){
 
         document.querySelector('.displayres').value += e.target.value
-        
+
     }
 
     function valSlice(){
@@ -33,8 +33,6 @@ function Calculator() {
     function clearAll(){
         document.querySelector('.displayres').value = ""
     }
-
-    // document.querySelector('.displayres').value = result
 
   return (
     <div>
